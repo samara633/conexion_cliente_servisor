@@ -1,0 +1,11 @@
+javac -d bin src\sockets\conexion\*.java src\sockets\cliente\*.java src\sockets\servidor\*.java src\sockets\main\*.java
+Esto creará las clases compiladas en la carpeta bin.
+-----------------------------------------------------------------------------
+Para correr el servidor:
+
+java -cp bin sockets.main.MainServidor
+
+
+Para correr el cliente:
+
+java -cp bin sockets.main.MainCliente
